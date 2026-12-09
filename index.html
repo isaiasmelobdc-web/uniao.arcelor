@@ -156,7 +156,7 @@ main{max-width:1600px;padding:24px 28px}
  <div class="panel"><div class="toolbar"><select id="movementFilter" onchange="renderMovements()" style="max-width:190px"><option value="">Todas as movimentações</option><option value="Entrada">Entradas</option><option value="Saída">Saídas</option></select><input id="movementSearch" placeholder="Buscar produto..." oninput="renderMovements()"></div><div class="tablewrap"><table><thead><tr><th>Data</th><th>Produto</th><th>Tipo</th><th>Quantidade</th><th>Peso</th><th>Observação</th></tr></thead><tbody id="movementsTable"></tbody></table></div></div>
 </section>
 <section class="page" id="pending">
- <div class="page-head"><div><h1>Pendentes de inspeção</h1><p>Registre cada devolução de projeto e acompanhe o prazo de 15 dias úteis para inspecionar.</p></div><button class="primary" onclick="openPending()">＋ Lançar devolução</button></div>
+ <div class="page-head"><div><h1>Aguardando Inspeção</h1><p>Registre cada devolução de projeto e acompanhe o prazo de 15 dias úteis para inspecionar.</p></div><button class="primary" onclick="openPending()">＋ Lançar devolução</button></div>
  <div class="cards" id="pendingDeadlineCards"></div>
  <div class="panel"><h2>Alertas de prazo</h2><div id="pendingDeadlineAlerts" class="muted">Nenhuma devolução aguardando inspeção.</div></div>
  <div class="panel"><div class="tablewrap"><table><thead><tr><th>Data devolução</th><th>Projeto</th><th>Quantidade devolvida</th><th>Prazo final (15 dias úteis)</th><th>Prazo / situação</th><th>Observação</th><th>Ação</th></tr></thead><tbody id="pendingTable"></tbody></table></div></div>
